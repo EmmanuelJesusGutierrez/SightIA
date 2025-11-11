@@ -32,5 +32,11 @@
 ### Pasos para ejecutar:
 - pip install pandas matplotlib scikit-learn numpy
 - python src/sightia_app.py
-- git clone https://github.com/EmmanuelJesusGutierrez/SightIA.git
-   cd sightia
+
+## Información de Entrega
+
+**Materia:** Taller de Proyectos 2  
+**Carrera:** Tecnicatura en tecnologias de la informacion - orientacion a desarrollo de videojuegos  
+**Fecha:** 11/11/2025  
+**Estudiante:** Emmanuel Jesus Gutierrez - DNI: 43136351 - egutierrez19@alumnos.kennedy.edu.ar  
+**Repositorio:** https://github.com/EmmanuelJesusGutierrez/SightIA  
