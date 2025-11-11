@@ -1,0 +1,501 @@
+﻿nombre,edad,compras,monto,satisfaccion
+Nuria MÃ¡rquez Pacheco,60,14,102693,4.226240784
+Graciana Llamas,51,15,103415,3.093029511
+Mariano FerrÃ¡ndez,68,13,184474,4.34380996
+MÃ¡ximo Pepito Zamorano SÃ¡enz,51,18,28460,3.826065613
+TristÃ¡n Quintanilla GarzÃ³n,18,19,151382,4.056183831
+Teodosio Quirino Bernat Castillo,60,9,105302,2.481840149
+Mirta Dolores Canet BÃ¡rcena,73,12,117320,4.822067335
+Blanca Galiano,69,11,89329,3.88065948
+Epifanio Rios Alfonso,62,13,52824,2.894631876
+Narciso Camps,58,20,7907,4.879217475
+Modesta Trillo Salas,41,10,230685,4.406914076
+AscensiÃ³n Suarez Contreras,53,11,66145,5
+Consuelo Fabiana Rosell Iglesia,64,12,68041,4.582539196
+Godofredo RodrÃ­guez Roca,47,21,164924,3.590222142
+Mamen Pedraza,25,12,127706.6,4.003818071
+Ambrosio JosÃ© Ãngel Villaverde Landa,45,22,147701,4.278894899
+Segismundo Hoz Estrada,66,18,43560,2.398591764
+Samanta Zapata,73,15,33437,4.461556588
+Mirta Larrea IÃ±iguez,54,19,106678,4.669864631
+Alcides Iglesias Vargas,42,20,81062,3.388766321
+MÃ³nica Gordillo-Mendoza,60,16,201608,4.706736924
+Soledad del Llorente,47,11,38240,2.984208604
+Feliciana Diez,76,18,165380,4.730344973
+Sarita Barbero Blanes,45,6,374661,4.460583611
+Dani MelÃ©ndez Donoso,36,6,99381,3.977925836
+Nilo Tormo-Quevedo,48,13,92737,4.592210976
+Marina Cabello Barriga,36,12,49167,5
+Remedios Alemany,47,11,16041,4.040234305
+Amanda Lopez MarÃ­,30,10,178765,5
+Florencia BÃ¡ez,25,11,9529.8,4.858383795
+Augusto Menendez-Costa,41,13,171575,5
+Sarita Martinez Almansa,44,15,49409,4.788235149
+JordÃ¡n GalvÃ¡n-Sevillano,48,8,52803,4.796006255
+Olga Puga-Riba,31,16,108916,3.688138168
+Herminio Checa Mora,67,13,175745,4.586607061
+Juan JosÃ© Arnaiz FernÃ¡ndez,37,18,731100,4.262125003
+Jose Carlos Correa GarcÃ©s,62,21,95857,5
+Lupe TomÃ©-FerrÃ¡ndiz,43,13,40523,5
+Isaura Roberta LuÃ­s MontaÃ±a,20,13,26062.4,5
+Manuel Marcos-Cadenas,48,12,42007,3.798224705
+MarÃ­a Ãngeles Sanchez BarÃ³n,55,13,115515,3.277596502
+VisitaciÃ³n Muro Perera,72,17,37330,4.866003659
+GerÃ³nimo Mayoral Pujol,33,15,248646,5
+Angelina Serna Huguet,72,24,48118,4.506435087
+Vasco Prado Prat,70,17,150605,4.875855592
+Mario Lucena Pera,49,13,81806,4.137405629
+Galo Taboada Espada,32,15,74785,4.896181799
+Susana Espada Palomares,32,9,57964,4.3006991
+Esther Reyes Correa,48,17,318669,4.388987017
+Luciano FernÃ¡ndez Torre,65,12,68425,3.057059518
+Danilo ViÃ±as Bayo,78,22,288410,4.490757107
+Alejandro DurÃ¡n,72,18,6938,3.659023182
+Oriana Ugarte-Comas,22,17,64032.5,3.823244643
+Alondra AcuÃ±a MontaÃ±a,68,13,37295,4.629331047
+Trinidad CaÃ±ete Escolano,27,24,18863.6,3.937919822
+ElÃ­as Esparza Coronado,77,17,92824,3.400829045
+Julio CÃ©sar CastejÃ³n Juan,64,24,127813,4.059072145
+Celso JosÃ© Hoyos Moliner,72,14,141210,4.161438861
+Adela GarzÃ³n Flores,41,11,59867,4.808798233
+Humberto Pablo Boada MartÃ­nez,21,18,36086.4,4.257087455
+Berto PeÃ±a Barco,41,15,15794,4.422535779
+MarÃ­a Dolores Aguilera Cazorla,44,7,104324,4.238062992
+Esmeralda Rosell,62,14,87844,3.873068399
+FabiÃ¡n CÃ¡ceres Planas,64,14,74059,3.674189539
+Omar CirÃ­aco Vicente Tur,45,21,222588,4.858401227
+Francisco Jose BaÃ±os JuÃ¡rez,77,12,56874,5
+Claudia Feijoo Gomila,43,13,56925,2.655020712
+Flavia Paredes Contreras,36,17,58267,3.071400079
+Fanny Corral Calvo,40,12,236928,4.239837219
+ToÃ±o Quesada Landa,46,20,105958,4.178396353
+Trinidad de Martinez,53,9,11727,5
+AnunciaciÃ³n Caballero Aramburu,20,12,67414.2,5
+Lucila del FarrÃ©,20,10,5677,4.686469036
+MÃ¡xima Mendez Carrasco,56,19,264698,3.709939449
+Galo Cifuentes Vicens,76,19,80908,3.666169379
+Constanza Fuertes Belmonte,37,15,73339,4.036609485
+Eligio de Sanjuan,66,13,93425,3.74887727
+Adelardo Bas Caro,79,10,370893,4.496802504
+Virgilio Aguilera Gisbert,40,12,103362,2.634777861
+Atilio Carnero,74,18,88618,4.555434703
+Jose Luis GutiÃ©rrez Tena,22,16,10664.5,5
+Tadeo BorrÃ¡s SÃ¡enz,60,9,818515,
+Irma FerrÃ¡ndiz DurÃ¡n,76,17,22340,4.48409375
+Rufino Arcos Torres,62,10,17220,4.403453127
+Jose RamÃ³n Ropero Sevillano,42,11,255661,3.989748416
+Roque Castillo Aparicio,75,20,115936,3.718688569
+Adelardo CÃ¡novas-PÃ©rez,46,14,179752,3.74401166
+Azahar Ballester,44,15,45569,5
+MarÃ­a Fernanda Sainz Valls,30,14,40339,3.802047832
+Andrea Escobar NoguÃ©s,49,15,167980,4.104733861
+Kike PiÃ±a MirÃ³,65,14,71723,3.988108858
+MarÃ­a Luisa de Villar,70,21,194725,3.531106105
+GermÃ¡n Carrera Manrique,19,22,211188.6,4.025138983
+JosÃ© Antonio Pinedo MascarÃ³,53,11,146096,3.880299299
+Nadia de HervÃ¡s,50,14,89682,4.819266855
+Sigfrido Sancho Redondo,73,20,74244,3.110024216
+Milagros Candelas Olmedo Silva,41,17,55139,3.954158466
+Alejo MÃ¡rquez CaparrÃ³s,58,15,77270,4.436799539
+Heraclio Villaverde,37,14,42685,3.828025041
+Isabela PeÃ±alver Luque,47,12,34132,5
+Florencia Mendez-Palmer,21,18,60916.1,4.523228668
+Yago Crespo Rey,22,12,41066.2,4.981765052
+Paola Perera Oller,41,22,126046,4.699021746
+Paco del CaÃ±ellas,77,12,104895,4.148441613
+Sancho Fortuny-Palma,24,17,18844.7,5
+RÃ©gulo Pi Manso,33,12,122942,4.861788597
+Chus Castillo Calzada,27,20,83247.5,3.667614114
+Chus Escamilla Barros,67,15,539980,4.857069079
+Jacobo PerellÃ³ Peralta,76,9,122191,4.998063039
+Reynaldo del Teruel,74,17,72517,4.520590109
+Fabiana Llamas Pozuelo,40,27,55440,3.395735655
+Hector Sola Carpio,63,11,142408,5
+Marta VelÃ¡zquez Silva,36,18,278062,3.491493754
+BrÃ­gida LucÃ­a Villegas Solsona,64,14,26516,5
+Evaristo Fortunato Aznar BuendÃ­a,26,11,35726.6,4.349468089
+Juan Francisco Torrents Bellido,50,21,114262,2.859613899
+Aurora Jimena Fuentes Batalla,30,15,59291,5
+Armando AragÃ³n SanmartÃ­n,33,17,263242,4.54685233
+Bernardo Palmer Anaya,32,10,55142,4.183141019
+Leonel del Criado,76,10,55892,3.839044865
+Emigdio Bosch SolÃ©,35,11,21624,3.875396925
+Vidal del Manzanares,66,17,381719,4.111582718
+Maxi Milagros Bermudez MÃ¡rmol,24,13,95763.5,4.459493317
+Rosario de Cruz,67,15,59550,3.387695438
+Amador Figueras AlcÃ¡ntara,21,15,52602.2,3.50253024
+Natanael Riba TomÃ©,51,14,17524,4.373432834
+Galo ChacÃ³n Cobos,55,7,58307,4.033484849
+Rosario Rubio AguilÃ³,39,15,134894,3.987963199
+Almudena Hervia Diez,64,14,64097,4.728077901
+Bonifacio Cornejo Acedo,47,18,54028,3.418038838
+Agapito del Bernad,32,11,81479,
+RamÃ³n Castellanos Fuentes,77,18,68763,5
+Elena Almagro,57,17,67527,3.991077932
+Nicodemo de IbÃ¡Ã±ez,26,12,27796.3,4.476095735
+AmÃ©rica Franch ValentÃ­n,78,19,71329,5
+Carmen del Salinas,33,12,92282,5
+Adela Pol LlabrÃ©s,35,15,75178,2.530470239
+Teodora Barros Figuerola,62,12,79683,3.485597057
+Flavia Aranda AndrÃ©s,56,19,61339,3.807099272
+BernabÃ© Paredes,25,12,26035.1,5
+Evelia Batalla Figueras,29,19,279778.1,2.796223376
+Valeria CaÃ±ellas Rodriguez,71,17,23998,4.72325277
+Silvestre Toro Donaire,33,15,105278,5
+Yaiza Benet PiÃ±eiro,78,10,72459,3.754319622
+Imelda Rosenda Castro Noguera,75,17,35998,3.887487946
+Eva Puga Villalonga,33,15,162193,3.986164574
+Guadalupe ValentÃ­n PelÃ¡ez,46,18,145895,4.119776606
+Emma de Andres,71,11,118178,2.821835527
+Feliciana del Jover,26,23,49360.5,3.983153013
+Curro Tomas,41,24,56639,5
+Carmela Cobo-Franco,54,16,48667,5
+Flor Ferrando Fuertes,71,14,66292,4.765805817
+Casemiro del Rovira,28,14,42763,4.545338582
+Juan Carlos Cisneros Orozco,41,13,84370,3.82913915
+Enrique BernabÃ© Espada Carrera,36,9,30136,3.607525552
+Javier Fabregat Martin,47,16,41151,4.232320166
+Marita Borrego Gilabert,57,20,126991,4.292402868
+Gema Vergara,36,22,60610,4.196003276
+Paloma Santos Valls,75,23,144005,3.142288643
+RubÃ©n Mateo Pujol,20,21,86432.5,3.1042009
+Santiago Nicolau Ortega,66,10,151735,5
+Epifanio Barrios Ãlvarez,23,20,76058.5,4.375030731
+Aitor Manuel,37,14,89098,4.75643858
+Loreto FabiÃ¡n LladÃ³ Velasco,51,11,108853,3.445953539
+Mirta Vilma Acosta Gibert,30,14,162138,3.473498637
+Eva MarÃ­a Cardona SanmartÃ­n,46,17,59841,4.811656088
+VÃ­ctor Iglesia Blanco,33,17,13538,5
+Guillermo Huguet,74,14,88041,2.834481528
+Encarna Lourdes Pellicer Pintor,40,13,12667,3.867778677
+Silvio FalcÃ³ Zurita,51,15,66158,5
+Encarnacion Ropero CarriÃ³n,51,20,32661,5
+JosÃ© Manuel Zabaleta MorÃ¡n,64,11,37154,4.75427233
+Raimundo Hernando Montenegro,61,7,84943,4.478765019
+Paco CÃ¡rdenas,44,20,73994,3.437245183
+Florencia Porcel Sarmiento,42,20,59068,4.314735388
+Horacio NoÃ© Arana PerellÃ³,37,18,256800,4.241492202
+Cruz CaÃ±ete,34,9,64018,2.839111994
+Imelda Lago Pera,19,22,53291,5
+Xavier Segarra Mayo,45,17,36944,4.604780465
+JosuÃ© Nevado-Vila,28,20,120638,5
+Alba Raquel Solana PiÃ±a,50,11,103148,
+CÃ©sar Angulo,42,17,108415,
+Edelmiro Cuevas Toledo,75,12,162456,3.666919648
+Jaime Salcedo Lopez,28,19,53369.4,3.492238949
+MarÃ­a Calvet Garmendia,25,15,82572,3.673669331
+Diego Canales JÃ¡uregui,32,12,42666,4.072536519
+Adriana Zurita-Gil,79,10,165496,4.258257745
+Albino Criado Estevez,27,20,109195.1,5
+Isaac Losa Garrido,33,9,150042,5
+Candelaria BorrÃ¡s,21,14,29113.7,4.914224631
+Belen Ana ViÃ±as Luna,28,13,102432.4,4.432259903
+Javier del CÃ³zar,37,16,37034,4.125078094
+Reynaldo CaÃ±ete Gaya,73,9,132980,4.601234379
+Amado RubÃ©n Arroyo OrtuÃ±o,21,13,81741.8,4.693132952
+Joan Rey ElÃ­as,27,20,17880.1,4.587671899
+Amparo Casanova Mayo,21,15,202799.1,4.099007423
+Diego Murcia AriÃ±o,21,16,145018.3,4.540986547
+Filomena Sobrino Bosch,41,14,67387,3.411380119
+Vicente Priego-Somoza,79,12,104800,3.526533092
+Bonifacio Custodio RamÃ­rez Frutos,69,13,84009,4.045931919
+Griselda Pozo Plana,28,21,67391.1,4.508584045
+Merche Pomares-Fabregat,21,11,27645.1,4.053354257
+GermÃ¡n Trillo,46,20,70895,3.718573902
+Claudia BadÃ­a FarrÃ©,76,14,201090,3.904828231
+Lino Casares MacÃ­as,45,20,81436,4.390347853
+Cayetano Demetrio Vilaplana Roma,54,11,159096,5
+Victor Manuel Rovira Camacho,33,24,20248,3.234948052
+Custodia Pizarro Pineda,41,16,87744,
+Fernando Sanz Aznar,45,15,43024,4.415525333
+Aurelia Almansa,75,11,55120,4.188578375
+Nazaret YÃ¡Ã±ez-PiÃ±eiro,31,11,52242,3.901678036
+Eric Donoso-Criado,53,17,170631,4.301367605
+Dionisio Aparicio Montenegro,51,13,49618,4.629439533
+Calista Lucas-Maestre,56,16,119673,4.704031716
+Armida Tena-Bejarano,78,8,150584,3.602739967
+Crescencia Serna Ledesma,65,13,150087,4.602081326
+Nereida Leal Fernandez,64,17,412440,3.905169674
+Vinicio CaÃ±ete,28,25,51180.5,4.676253067
+Marco Llamas Saura,30,16,802585,3.796282545
+Vanesa AbellÃ¡n Poza,48,17,783320,4.60254103
+Yago del Sanchez,55,12,114314,4.658489233
+SebastiÃ¡n VelÃ¡zquez Paz,27,9,26556.6,3.489102106
+Roberto SÃ¡enz CortÃ©s,70,13,61964,4.801807546
+Samanta del ViÃ±a,27,12,99283.8,5
+Rosalina del Torres,58,19,113014,3.515442458
+Marcela Araujo Morales,54,16,69886,4.62906658
+PlÃ¡cido Rios Tormo,74,20,119210,5
+Custodia del Rubio,31,12,100271,4.331011159
+Celso Morell GarcÃ©s,19,15,74218.9,4.122421704
+Armando del EscrivÃ¡,20,10,129478.3,5
+Jenny Berenguer GÃ¡mez,78,15,78011,5
+Melisa YÃ©ssica Cadenas Ribes,55,14,184013,3.685419009
+Conrado Capdevila Macias,77,14,246916,5
+Belen Pina OcaÃ±a,21,21,43295,3.048439997
+Ruperto Nicolau,45,7,55211,4.153185477
+Maximiano Casal Cuadrado,72,24,40668,5
+Tito Atienza Arcos,30,17,123619,4.344826803
+Curro de Marcos,26,18,73290.7,4.285991191
+Oriana Iniesta Oller,41,20,251653,3.222368947
+Albino Pedrosa Mateos,51,12,82094,4.44070594
+Toribio Barral,65,18,82158,4.227128528
+Heriberto Ciro Camacho Infante,53,10,13697,5
+Dafne Torrents Abascal,39,6,20989,3.993312836
+Marciano Iborra-Planas,51,16,167655,3.726169957
+Eustaquio Garmendia Sotelo,77,11,481855,5
+Azahara de Mendoza,74,10,118649,3.430622318
+Sandra Giralt Salvador,63,15,154675,
+Tadeo Carbonell Bustamante,47,13,86259,3.144662956
+MÃ¡ximo MÃ¡rmol,71,18,123427,5
+Sandalio PiÃ±a-Amat,37,15,177785,4.362450495
+Geraldo Giralt Manzano,71,18,162914,4.003997177
+Manola Galiano Urrutia,77,17,27070,4.753491856
+Modesto Capdevila Huerta,72,15,20871,4.133581345
+Florentino Ribas Llorente,30,19,154451,4.404657781
+Samanta CaÃ±ete Landa,31,17,144863,5
+Leyre Guijarro Bravo,54,5,497440,2.441562465
+Reyes JoaquÃ­n Urrutia Barranco,26,20,100043.3,4.544936959
+CirÃ­aco Basilio Agudo Cerro,68,18,26931,4.64050361
+Amelia de Gargallo,66,17,68981,3.523997618
+Ricarda VerdÃº,30,13,22319,4.726470318
+Valerio BertrÃ¡n-Tenorio,47,16,95283,3.772206416
+Natividad Morillo-Ferrer,56,11,6800,4.411163096
+Dalila CÃ¡ceres Mercader,38,16,42539,3.523947703
+Nazaret Cal Cornejo,69,10,606170,3.903359482
+Angelina de Mayo,48,13,151937,4.600976873
+Laura EscrivÃ¡ ManjÃ³n,61,17,56401,3.437739629
+HernÃ¡n Bernad BenÃ­tez,41,17,46676,5
+Tamara Cifuentes BayÃ³n,71,17,80138,4.641396507
+Encarna Roura Requena,49,15,5658,4.140120803
+Serafina Segovia,19,23,58507.4,5
+Amor Baeza Marin,26,8,43431.5,4.2793025
+MoisÃ©s Zabaleta Solana,73,12,106569,4.999873612
+Marcelo Villalobos Barbero,50,15,370090,4.847659283
+Tiburcio Canet,69,14,12582,3.435060499
+Claudio Dominguez,21,10,16128.7,5
+Alfredo Ãngel Amor,25,19,21406,5
+Joel Pardo Molins,19,14,54591.6,5
+Francisco Jose SuÃ¡rez,70,9,78762,3.924188023
+Nando Santiago,78,10,145374,5
+Francisco Torrijos Robles,26,13,89160.4,4.189685948
+Ofelia Seco Urrutia,45,16,205918,3.929838144
+Emma Llano-Nadal,31,16,70905,4.589892436
+Ariadna Genoveva Rico ManjÃ³n,18,13,85015,4.037532726
+Jacinta de Pera,75,24,114338,3.640974013
+Eli Cal Pacheco,49,21,43944,5
+Danilo AmigÃ³ Quevedo,36,20,290874,4.298294299
+Glauco Nico Costa SimÃ³,18,13,19416.6,4.058226584
+Dolores Rosales Zamora,47,10,76590,4.261455931
+Nacio Zaragoza-Conde,25,10,56416.5,3.595444665
+Francisco Javier Albert Gual Vargas,44,25,2186,5
+Pancho YÃ¡Ã±ez,24,18,6421.1,4.448505538
+Adalberto Aliaga-Rosell,31,14,22043,3.841612672
+Anabel Castell ElÃ­as,48,15,142399,4.125764523
+JosÃ© Merino-Andrade,47,11,51212,4.656034776
+Graciano Jove Zamora,67,14,181716,3.412413043
+Demetrio Casemiro Quintana AragonÃ©s,56,10,148958,4.252557093
+Soledad Briones,69,18,248685,4.628308594
+AgustÃ­n Leiva Bernal,20,19,63832.3,4.320474666
+Sosimo Osorio Berenguer,27,13,45458.7,4.285853609
+Hilda de NoguÃ©s,34,13,133150,4.591966091
+Cayetana Comas,61,18,25086,5
+Rafa Colomer Guillen,70,13,329800,2.843102393
+Abraham Figueras SalmerÃ³n,74,11,137283,4.366727936
+Fabricio Castrillo Aguirre,75,13,47364,5
+Vicente AragÃ³n AlmazÃ¡n,35,13,95513,4.592931827
+Elodia Machado Zurita,35,12,19531,2.599424227
+Loreto Verdejo AdÃ¡n,72,10,120925,4.738384533
+AscensiÃ³n Berenguer Guerrero,32,12,26220,4.451072975
+Carmela Plana MacÃ­as,72,13,90454,2.743804202
+Timoteo Flor-MascarÃ³,76,13,22471,3.268996763
+Amando RamÃ­rez,74,21,65665,5
+Ulises GuzmÃ¡n-Alonso,76,15,173510,4.786130111
+Raimundo Tapia GÃ¡rate,59,14,95076,3.744721789
+Custodio Carreras BuendÃ­a,25,15,61096.7,3.693406218
+Azahar del SacristÃ¡n,62,16,72294,2.550733999
+Timoteo Mendez Marti,41,29,100023,3.136374667
+Victor Luz Pombo,76,17,241064,4.851981762
+VÃ­ctor Bru Crespo,60,17,818940,3.236945912
+Nacho Feijoo Vega,53,16,25500,4.787590481
+Herberto Amador BarcelÃ³,59,13,94012,4.451319465
+JoaquÃ­n Olmo-Losa,45,13,362544,5
+MarÃ­a Pilar RocÃ­o Vicens Montenegro,44,13,171862,5
+Amaro Quiroga Berrocal,75,20,92879,5
+GerÃ³nimo Sastre CuÃ©llar,65,16,62888,4.812855872
+Paulino Bermejo Marco,63,15,206417,4.936473098
+Caridad de Olivares,29,19,100601.9,4.686006106
+Lino Fuertes Flor,52,13,80483,5
+Rosa MarÃ­a AriÃ±o,63,10,64454,4.765126281
+Bernarda Gutierrez Burgos,65,16,42111,3.257405
+Quirino del Naranjo,33,12,54752,3.911434449
+Amparo SaldaÃ±a Montserrat,75,17,129987,5
+Federico Cayetano Tejedor ValdÃ©s,63,15,98095,4.897192825
+FabiÃ¡n OrdÃ³Ã±ez,23,17,24835.3,4.367071302
+Gerardo Casanova Barros,38,11,485745,5
+Azahara Malena Palau Fabra,62,18,62475,4.123988969
+JosÃ© Antonio Clemente Villa,68,17,50291,4.10369137
+Olalla Clavero BeltrÃ¡n,60,15,173812,3.568026866
+Timoteo Roberto Valbuena Novoa,30,11,121595,4.312446307
+Custodio Chaparro CastaÃ±eda,73,17,160602,4.076327624
+Danilo Acosta Jover,68,13,47919,3.172288419
+JesÃºs Paniagua Pablo,75,14,88456,3.910992612
+Josefa Rodriguez Canales,65,17,71964,4.756544102
+Filomena JuliÃ¡ GonzÃ¡lez,76,14,80708,4.45419072
+Vicenta Garriga-Luque,50,11,18095,3.859014243
+BartolomÃ© Sala Amor,62,14,66306,4.334392734
+Tadeo GarcÃ­a-Roda,41,17,86379,4.285646456
+Jacinto FalcÃ³n MartÃ­nez,67,9,92489,5
+Nieves Judith Bermejo Villalonga,28,12,79126.6,2.760587474
+Adelardo Landa Tamayo,30,19,118488,
+Marcos Almansa GascÃ³n,72,12,68653,4.04291703
+Bruno Almansa Rozas,43,19,363288,4.073086285
+Amada Nayara Lucena Rocamora,19,18,67238.5,5
+Eugenia Arellano QuirÃ³s,33,16,180740,5
+Dominga de Goicoechea,65,5,33991,
+Gabino SantamarÃ­a Oliveras,45,18,41965,4.358435452
+Raimundo de IbaÃ±ez,63,18,65695,3.425836995
+Severo Montserrat-Bonet,34,12,206936,3.781250838
+Erasmo Arnaiz BermÃºdez,37,13,254670,4.241917635
+Ãlvaro Aliaga Valenzuela,35,25,105490,
+Teresa Reguera GoÃ±i,65,14,349853,3.283696125
+Claudia Contreras Reguera,34,17,25013,5
+Sosimo LlabrÃ©s-Rocamora,26,13,41814.5,5
+GastÃ³n Moles,35,19,58757,4.352220278
+Angelina AntÃºnez,19,18,17379.6,5
+Primitiva Montes,63,14,95991,5
+Mario Aurelio Donoso Herrera,79,14,49768,2.687921555
+Rita Barrio Hidalgo,35,14,57745,4.385397291
+JesÃºs Lloret ValentÃ­n,27,6,53875.5,3.450453665
+AdoraciÃ³n TomÃ© Elorza,45,17,36157,2.444713418
+EncarnaciÃ³n Crespo Chico,51,15,154741,3.859963045
+BernabÃ© de Mesa,78,11,185394,4.855345699
+HernÃ¡n Toro Pintor,45,17,16332,5
+Alejo Portero Mateos,30,10,8043,3.357643317
+Salud Roura,68,13,191966,4.860476673
+Balduino de Bustamante,60,15,174768,3.821620653
+Vinicio Gual-Iglesia,76,14,223034,4.522345839
+Jordana Taboada Manrique,67,13,180381,3.181686867
+Itziar Villalonga Bilbao,37,16,427095,4.801707045
+Ani Rubio Vilalta,59,25,38881,5
+Olivia BarberÃ¡ Verdejo,47,15,16791,4.775792776
+Ãlvaro Delgado Teruel,71,11,103726,5
+Toribio Elorza Zorrilla,38,25,104773,4.144584491
+Felipe Santos PÃ¡ez,79,19,220572,5
+Federico Mendoza MillÃ¡n,63,11,51561,4.274582306
+Soledad Morena AragÃ³n Fajardo,53,12,68746,5
+Celso Pepe Rodriguez Hoyos,71,19,46686,5
+Fabricio Peinado Torrent,75,12,86032,5
+Paco del Aguirre,72,11,73474,5
+Paloma MendizÃ¡bal Donaire,53,12,38323,4.321856637
+Amarilis Riba BarragÃ¡n,65,10,165986,4.32568476
+Tito Carbonell Requena,18,17,43004.5,3.942386176
+Nazaret del NÃºÃ±ez,19,27,99346.1,4.54147549
+Reyna Barrios OlivÃ©,30,22,159569,3.542851718
+Socorro de Sabater,33,21,36286,3.867388329
+CirÃ­aco CerdÃ¡n Rovira,42,18,71070,3.29101867
+Olegario Gordillo Gomis,77,15,128064,3.369171939
+HernÃ¡n de Paz,54,11,177654,3.918641637
+Heraclio DÃ­az Aznar,55,16,33024,5
+LucÃ­a Aller Leal,54,13,104784,5
+Carlito de Rovira,58,25,120671,2.954797889
+Edmundo de Sarmiento,32,19,95871,1.708949318
+Pancho Teruel Prieto,20,8,123906.3,4.711279279
+Pastor BarcelÃ³ Cadenas,25,15,93522.8,4.844124589
+Victoria Pinilla Gelabert,77,12,83905,3.419417914
+Alonso Segismundo Sabater Mayo,79,18,52366,3.473999159
+Esperanza Hidalgo Aroca,35,16,169577,5
+Agustina Larrea Rubio,57,15,23122,4.663849117
+Jovita Tania Carballo Alfonso,37,22,25278,5
+Dora Moliner Barranco,59,19,32443,2.255329015
+MÃ³nica Costa-Grau,60,10,110143,5
+Victoria Higueras EnrÃ­quez,37,16,96051,4.564816229
+Esteban Jara-Cobo,48,20,85193,3.755562952
+Gervasio Botella Llobet,75,11,127075,4.344764929
+Vilma Tamayo-PeirÃ³,46,15,31573,4.14516067
+Micaela Laguna,74,18,72335,3.057462101
+Felisa Morante BertrÃ¡n,66,18,7806,4.54929303
+Benigno MorÃ¡n Galiano,59,21,258074,5
+JoaquÃ­n Paz GutiÃ©rrez,30,13,433805,3.327342934
+Fabio TerrÃ³n GimÃ©nez,79,18,23834,5
+Baudelio del Rubio,59,14,81839,4.828992214
+Ãgueda Cadenas Andres,59,22,20480,3.710548856
+Lino Gonzalo Cases MontalbÃ¡n,68,9,110553,5
+Leopoldo Mariscal-Mateu,78,12,72398,2.687830639
+Petrona Iglesia VallÃ©s,25,8,102611.6,3.055339065
+Nerea AbellÃ¡n-Amat,43,14,22836,4.528185199
+Candelas BolaÃ±os BenÃ­tez,25,16,102854.5,4.351630945
+Ariel Agapito CaÃ±as Nebot,36,17,66621,3.9736739
+Julia Barreda Amores,59,15,74868,4.063974483
+Ãfrica PavÃ³n Santana,22,15,68719,4.499767064
+Paulino del Urrutia,30,12,126017,3.759622405
+SalomÃ³n DÃ­ez MÃ©ndez,46,11,57637,4.324887879
+Guadalupe de Torralba,61,17,45728,4.007674121
+Ernesto Castilla Cuenca,55,14,111532,5
+Felix Matas MendizÃ¡bal,32,16,28854,5
+Zaira Vilma PiÃ±eiro Macias,21,11,46420.5,3.479804802
+Florentina de OrdÃ³Ã±ez,38,11,120307,5
+Laura Osorio,45,18,272998,4.709321553
+Aura Salamanca,58,14,81119,3.957948082
+Atilio de Olivares,61,15,81905,3.469321696
+Lisandro Raya Francisco,61,18,308222,5
+Amando LuÃ­s,77,17,126678,4.580181887
+Tito Ledesma Manso,78,16,115674,4.255769612
+Soraya Ledesma GonzÃ¡lez,32,17,84547,4.629069816
+Ulises Carrera,29,17,43266.3,3.470451255
+Graciana Figueras,78,10,25773,5
+Nico Jose Ignacio Garay Arranz,23,5,227493,3.441532485
+Catalina Gomila,49,11,61408,
+Lola Llorente Mir,25,17,36658.3,3.448322557
+Caridad JuliÃ¡ Nieto,56,11,42625,3.446866868
+Jordi Fernando AlemÃ¡n AndrÃ©s,77,11,197950,4.331126702
+Olivia Andreu Herranz,20,25,76523.3,5
+DarÃ­o del Bello,24,20,111847.4,3.44161607
+Angelita Barreda Ribas,27,11,180943.7,5
+Teodora del Tejada,19,12,71252.3,4.588951892
+Marciano PÃ©rez Estevez,33,12,101863,5
+Luna ValentÃ­n Torrens,26,15,28534.8,4.872644442
+Victor Gimeno AcuÃ±a,69,19,255853,4.465428946
+Wilfredo Llanos Sevillano,21,15,153002.5,5
+Eligia Gibert-Benavente,21,15,260642.2,4.846784966
+PurificaciÃ³n Arcos-Fabregat,46,9,26652,3.521808378
+MarÃ­a Fernanda de Gimeno,32,16,69897,4.658424841
+Pablo Gerardo Azorin Aparicio,38,17,31856,4.425889671
+Vito Baquero Montero,62,11,68168,3.659891142
+MarÃ­a Manuela Rojas,37,22,94552,4.843259586
+AdriÃ¡n Ledesma-Montes,24,16,42684.6,4.823060295
+Ildefonso Macario Aramburu MÃ©ndez,63,18,60539,3.678920905
+Miguel Vicens,78,24,123924,4.661276747
+Nadia Celestina BaÃ±os Olmo,55,14,43212,3.76824338
+Teodosio Codina Uriarte,30,25,7597,3.4808112
+Ani Bernat Valderrama,19,9,131472.6,3.897658538
+LÃ¡zaro PeÃ±alver Llano,77,12,63192,5
+Dafne NicolÃ¡s Rosales,24,15,57026.9,4.365909185
+Segismundo de Abril,23,16,59987.9,3.977203296
+Ana BelÃ©n Manuela Tovar Delgado,45,9,37683,5
+JosÃ© Manuel Saturnino Tello Herrera,25,18,106059.1,4.098211984
+Borja Fajardo-Milla,63,13,114532,3.667932563
+Victoria de Parejo,42,14,199395,4.770373913
+Fabricio Collado Cabrera,58,13,55151,4.141528427
+Dora del Reguera,34,19,117779,5
+Curro de Tejera,24,10,20048.7,4.235718041
+Pedro JoaquÃ­n Pacheco Leiva,22,14,121319.8,3.759069734
+JoaquÃ­n Benet,60,15,108524,3.523879156
+Teresa AlcÃ¡ntara Blazquez,22,17,107994.6,4.686842726
+LucÃ­a Tenorio,19,12,145635,5
+Eugenio Aguirre-Bosch,79,19,227280,3.717910376
+Noelia RÃ­os Blanes,33,10,64775,4.375237007
+Amelia Bernardita CarbÃ³ Lillo,73,17,73059,4.226574546
+Ceferino Salgado-Coronado,62,17,47067,5
+Fabio Tejero LlabrÃ©s,24,18,72312.1,4.561910022
+Martin Portillo-Vaquero,75,9,31791,4.943805167
+Hortensia Coello NuÃ±ez,48,13,34884,5
+Baudelio NuÃ±ez-Rodriguez,47,15,96359,4.706078315
+Custodio Juan Riba,62,14,116672,4.357336628
+JosÃ© Pastor Valderrama,62,19,79490,2.723275368
+Viviana Valbuena Blanes,22,15,83184.5,3.665087204
+RomÃ¡n Carmona Fuertes,63,15,57410,3.855914564
+Azeneth de Cabrero,44,22,200635,4.96291488
+Encarnita Piquer,41,14,61879,3.962235995
+Haroldo Serna-Arana,37,13,51375,5
+MarÃ­a Del Carmen Goicoechea,47,11,44563,4.300341025

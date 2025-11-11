@@ -1,0 +1,41 @@
+REPORTE SIGHTIA - ANÁLISIS DE CLIENTES
+==================================================
+
+📊 RESULTADOS DEL ANÁLISIS
+==================================================
+
+📈 ESTADÍSTICAS BÁSICAS:
+• Total de clientes: 6
+• Edad promedio: 24.3 años
+• Compras promedio: 2.8
+• Valor promedio: $941.67
+• Satisfacción promedio: 2.2/5.0
+
+📊 GENERANDO GRÁFICOS...
+• Los gráficos se abrirán en una ventana nueva
+✅ Gráficos generados exitosamente
+
+🎯 EJECUTANDO SEGMENTACIÓN...
+🎯 SEGMENTACIÓN CON MACHINE LEARNING (K-MEANS):
+
+• Segmento A: 4 clientes
+  - Edad promedio: 17.0 años
+  - Monto promedio: $1025.00
+  - Compras promedio: 1.0
+
+• Segmento B: 1 clientes
+  - Edad promedio: 35.0 años
+  - Monto promedio: $350.00
+  - Compras promedio: 12.0
+
+• Segmento C: 1 clientes
+  - Edad promedio: 43.0 años
+  - Monto promedio: $1200.00
+  - Compras promedio: 1.0
+
+✅ Segmentación completada usando: edad, monto, compras
+
+
+==================================================
+✅ Análisis completado exitosamente!
+
